@@ -1,0 +1,12 @@
+## Pluto
+
+I build tools that check what language models and agents actually did.
+
+### Selected work
+
+| Project | What it is |
+| --- | --- |
+| [neural-referee](https://github.com/pluto2060/neural-referee) | Verifier for computers compiled into transformer weights: finds the first wrong step and the faulty sublayer. |
+| [sequential-coherence-transformers](https://github.com/pluto2060/sequential-coherence-transformers) | From-scratch clause-order ablation on transformer representations: a partial replication, reported with its limits. |
+| [consumer-atom-review](https://github.com/pluto2060/consumer-atom-review) | Evidence-capped consumer-psychology idea review (75 atoms, 8 layers) as a compiler-checked policy. |
+| [HalluMaze](https://github.com/pluto2060/HalluMaze) | A maze navigation benchmark for LLM metacognitive error recovery. |
